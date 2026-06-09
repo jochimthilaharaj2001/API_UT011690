@@ -1,0 +1,48 @@
+# Build results
+bin/
+obj/
+Debug/
+Release/
+
+# Visual Studio files
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# NuGet packages
+*.nupkg
+packages/
+*.snupkg
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.swp
+
+# Resharper / Rider
+_ReSharper*/
+*.DotSettings.user
+
+# Other IDE settings
+.idea/
+*.iml
+
+# Auto-generated files
+Generated_Code/
+
+# ASP.NET Core specific
+appsettings.Development.json
+appsettings.*.json
+secrets.json
+
+# Entity Framework migrations (optional, if generated)
+Migrations/
+
+# Static web assets
+wwwroot/lib/

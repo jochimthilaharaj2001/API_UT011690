@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Accounts</title>
+</head>
+<body>
+    <h1>Bank Accounts</h1>
+    <table border="1">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Account Holder</th>
+                <th>Balance</th>
+            </tr>
+        </thead>
+        <tbody id="tableBody"></tbody>
+    </table>
+
+    <script>
+        async function loadData() {
+            const response = await fetch("https://localhost:7060/");
+            const data = await response.json();
+
+            const tableBody = document.getElementById("tableBody");
+            tableBody.innerHTML = ""; // clear existing rows
+
+            data.forEach(item => {
+                const row = document.createElement("tr");
+                row.innerHTML = `
+                    <td>${item.id}</td>
+                    <td>${item.accountHolder}</td>
+                    <td>${item.balance}</td>
+                `;
+                tableBody.appendChild(row);
+            });
+        }
+
+        // Step 10: Call function on page load
+        window.onload = loadData;
+    </script>
+</body>
+</html>
